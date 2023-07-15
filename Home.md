@@ -105,7 +105,7 @@ EndlessWorld_DarkGemLand-开发手记
 		 - [下载Interop.WMPLib.dll](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/releases/download/Requires/Interop.WMPLib.dll)
 		 - [下载wmp.dll](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/releases/download/Requires/wmp.dll)    
 	- Json运行库
-         - [下载Newtonsoft.Json.dll](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/releases/download/Requires/Newtonsoft.Json.dll)
+		 - [下载Newtonsoft.Json.dll](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/releases/download/Requires/Newtonsoft.Json.dll)
 
 #### WINDOWS7系统部分文字缺失问题
 
