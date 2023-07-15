@@ -110,15 +110,13 @@ EndlessWorld_DarkGemLand-开发手记
 #### WINDOWS7系统部分文字缺失问题
 
 ==解决方案:==
-
  - [更新Windows补丁包Windows6.1-KB2729094-v2-x64](https://support.microsoft.com/zh-cn/topic/%E7%8E%B0%E6%8F%90%E4%BE%9B%E5%AF%B9-windows-7-%E5%92%8C-windows-server-2008-r2-%E4%B8%AD-segoe-ui-%E7%AC%A6%E5%8F%B7%E5%AD%97%E4%BD%93%E7%9A%84%E6%9B%B4%E6%96%B0-0743a473-3afe-e8b2-7c20-54aa430463d6)
 
 #### SQLite. Interop. Dll无法识别模块 (缺少Visual C++2010Service库)
 
 ==解决方案:==
-
- - 更新安装Vcredist_x86[官方页面](https://www.microsoft.com/en-us/download/details.aspx?id=26999)
- - [下载链接](https://www.microsoft.com/en-us/download/confirmation.aspx?id=26999&6B49FDFB-8E5B-4B07-BC31-15695C5A2143=1)
+- 更新安装Vcredist_x86 [官方页面](https://www.microsoft.com/en-us/download/details.aspx?id=26999)
+- [下载链接](https://www.microsoft.com/en-us/download/confirmation.aspx?id=26999&6B49FDFB-8E5B-4B07-BC31-15695C5A2143=1)
 ---
 
 ## **🤝帮助&支持**
