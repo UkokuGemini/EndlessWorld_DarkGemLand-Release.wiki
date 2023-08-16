@@ -28,6 +28,7 @@
  - [怪物效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Monster)
  - [其他效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Global)
 #### 🍡物品
+ - [消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Consum)
  - [酒品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Wine)
 #### 📨Tips
  - [Tips](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Text_Tips)
