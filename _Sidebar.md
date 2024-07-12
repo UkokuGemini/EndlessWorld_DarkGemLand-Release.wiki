@@ -26,6 +26,7 @@
  - [管家效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Fac)
  - [神社效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Shrine)
  - [怪物效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Monster)
+ - [遗迹效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Relic)
  - [其他效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Global)
 #### 🍡物品
  - [战斗消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Potion)
