@@ -29,7 +29,7 @@
  - [其他效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Global)
 #### 🍡物品
  - [战斗消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Potion)
- - [特殊消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Speical)
+ - [特殊消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Special)
  - [其他消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Consum)
  - [酒品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Wine)
 #### 📨Tips
