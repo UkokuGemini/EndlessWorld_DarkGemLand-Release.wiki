@@ -55,7 +55,7 @@ EndlessWorld_DarkGemLand-开发手记
 
 ## **🔬最新开发进度**
 
-<img style="float:left" src="https://badgen.net/badge/release/Version5.0.6[2022-02-25]">
+<img style="float:left" src="https://badgen.net/badge/release/Version5.5.0[2024-07-25]">
 <img style="float:left" src="https://badgen.net/github/last-commit/UkokuGemini/EndlessWorld_DarkGemLand-Release/MainBranches">
 <img style="float:left" src="https://badgen.net/github/commits/UkokuGemini/EndlessWorld_DarkGemLand-Release/MainBranches">
 .
