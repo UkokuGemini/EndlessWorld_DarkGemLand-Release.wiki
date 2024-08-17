@@ -2,8 +2,12 @@
 ---
 
 ## **近期**
+<<<<<<< HEAD
 锻造券：减少锻造时间
 
+=======
+锻造券
+>>>>>>> ad329b192fad9f570f7fd155b87eb964eb107c10
 ***
 ## **短期计划**
 ##### 遗迹Relic
@@ -20,6 +24,7 @@
 		2. 某个时间段后
 ***
 ## **长期计划**
+<<<<<<< HEAD
 ###持續添加
 - 特殊物品
 	- 鍛造券?
@@ -44,6 +49,17 @@
 	- 97 圣书残页
 	- 99 大天使的羽毛
 -  怪物技能補全 [[Skill_Monster]] ()
+=======
+### 物品
+- **战斗消耗品**  [[Net Project/EW.Wiki/EndlessWorld_DarkGemLand-Release.wiki/Item_Potion|Item_Potion]] #持续添加
+- **神器实现**[[Net Project/EW.Wiki/EndlessWorld_DarkGemLand-Release.wiki/Skill_GodItem|Skill_GodItem]] #实装 
+	 - 89 蛇女魔杖
+	 - 91 女巫斗篷
+	 - 93 天使外衣
+	 - 97 圣书残页
+	 - 99 大天使的羽毛
+- 怪物技能補全 [[Skill_Monster]] ()
+>>>>>>> ad329b192fad9f570f7fd155b87eb964eb107c10
 	- ~~隐匿身形 `怪物技能`:下一回合完全隐匿身形.~~
 	- 瘟疫 `怪物技能`:每回合附加损失当前生命1%伤害.
 	- 噩梦 `怪物技能`:在本回合内让敌方攻击自身一次.

@@ -13,8 +13,8 @@
  - [职业技能](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Skill_Hero)
  - [怪物技能](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Skill_Monster)
  - [隐藏技能](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Skill_Unvisiable)
-##### 🔮神器及神器技能
- - [神器技能](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Skill_GodItem)
+##### 🔮神器及神器效果
+ - [神器及神器效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Skill_GodItem)
 #### 👔人物
  - [人物背景](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Npc)
 #### 🏛地点
@@ -26,9 +26,11 @@
  - [管家效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Fac)
  - [神社效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Shrine)
  - [怪物效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Monster)
+ - [遗迹效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Relic)
  - [其他效果](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Buff_Global)
 #### 🍡物品
- - [消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Consum)
+ - [战斗消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Potion)
+ - [特殊消耗品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Special)
  - [酒品](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Item_Wine)
 #### 📨Tips
  - [Tips](https://github.com/UkokuGemini/EndlessWorld_DarkGemLand-Release/wiki/Text_Tips)
