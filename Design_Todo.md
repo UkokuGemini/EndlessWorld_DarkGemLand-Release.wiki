@@ -2,12 +2,6 @@
 ---
 
 ## **近期**
-<<<<<<< HEAD
-锻造券：减少锻造时间
-
-=======
-锻造券
->>>>>>> ad329b192fad9f570f7fd155b87eb964eb107c10
 ***
 ## **短期计划**
 ##### 遗迹Relic
@@ -24,7 +18,6 @@
 		2. 某个时间段后
 ***
 ## **长期计划**
-<<<<<<< HEAD
 ###持續添加
 - 特殊物品
 	- 鍛造券?
@@ -49,7 +42,6 @@
 	- 97 圣书残页
 	- 99 大天使的羽毛
 -  怪物技能補全 [[Skill_Monster]] ()
-=======
 ### 物品
 - **战斗消耗品**  [[Net Project/EW.Wiki/EndlessWorld_DarkGemLand-Release.wiki/Item_Potion|Item_Potion]] #持续添加
 - **神器实现**[[Net Project/EW.Wiki/EndlessWorld_DarkGemLand-Release.wiki/Skill_GodItem|Skill_GodItem]] #实装 
