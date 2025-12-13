@@ -7,7 +7,9 @@
 ## **短期计划**
 ##### 遗迹Relic
 - 遗迹Buff [[Buff_Relic]] 还需添加（反击/闪避/高回复/无法回复）
+	- 遗迹（物理免疫）在第19局造成了伤害Bug
 - 统计目前为全局,考虑增设角色金钱统计
+- 退出确认窗口
 	
 	语言切换上:
 - 百科目录不会跟随变换
@@ -24,13 +26,13 @@
 - 職業
 	- 王道
 	- 鬼道
-- **战斗消耗品**  [[Net Project/EW.Wiki/EndlessWorld_DarkGemLand-Release.wiki/Item_Potion|Item_Potion]] #持续添加
+- **战斗消耗品**  [[Item_Potion|Item_Potion]] #持续添加
 	 -  巨神残铁.该回合魔法免疫.
 	 -  精灵之翼- 该回合物理免疫.
 	 -  上古卷轴 该回合不消耗魔法.
 	 -  石块- [投掷物].造成当前生命一定比例伤害.
 	 -  利器- [投掷物].造成最大生命一定比例伤害.
-- **神器实现**[[Net Project/EW.Wiki/EndlessWorld_DarkGemLand-Release.wiki/Skill_GodItem|Skill_GodItem]] #实装 
+- **神器实现**[[Skill_GodItem|Skill_GodItem]] #实装 
 	- 89 蛇女魔杖
 	- 91 女巫斗篷
 	- 93 天使外衣
@@ -38,8 +40,8 @@
 	- 99 大天使的羽毛
 -  怪物技能補全 [[Skill_Monster]] ()
 ### 物品
-- **战斗消耗品**  [[Net Project/EW.Wiki/EndlessWorld_DarkGemLand-Release.wiki/Item_Potion|Item_Potion]] #持续添加
-- **神器实现**[[Net Project/EW.Wiki/EndlessWorld_DarkGemLand-Release.wiki/Skill_GodItem|Skill_GodItem]] #实装 
+- **战斗消耗品**  [[Item_Potion|Item_Potion]] #持续添加
+- **神器实现**[[Skill_GodItem|Skill_GodItem]] #实装 
 	 - 89 蛇女魔杖
 	 - 91 女巫斗篷
 	 - 93 天使外衣
